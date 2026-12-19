@@ -1,0 +1,22 @@
+body {
+    background-color: #FFF0F3;
+    font-family: Arial, sans-serif;
+    color: #39282D;
+    margin: 0;
+}
+ /*body styling*/
+ 
+ H1 {
+    font-size: 2em;
+    color: #B91C36;
+    margin-bottom: 0.5em;
+ }
+
+ nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+ }
+ nav > ul {
+    display: flex;
+ }
