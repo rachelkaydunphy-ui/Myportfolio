@@ -19,13 +19,14 @@ body {
  }
  nav > ul {
     display: flex;
+    flex-wrap: wrap;
  }
  nav a {
     display: block;
-    padding: 10px;
+    padding: 15px 20px;
     text-decoration: none;
     color: #39282D;
-    font-weight: 600px;
+    font-weight: 700;
     font-size: 1.2em;
  }
  nav a:hover {
