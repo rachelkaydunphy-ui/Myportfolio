@@ -7,7 +7,15 @@ body {
     margin: 20px;
 }
  /*body styling*/
- 
+.sitetitle {
+    font-family: 'Fraunces', serif;
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: left;
+    padding: .5em;
+
+ }
+
  H1 {
     font-family: 'Fraunces', serif;
     font-size: 3em;
