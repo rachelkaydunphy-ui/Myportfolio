@@ -2,7 +2,7 @@ body {
     background-color: #FFF0F3;
     font-family: Arial, sans-serif;
     color: #39282D;
-    margin: 0;
+    margin: 20px;
 }
  /*body styling*/
  
@@ -19,4 +19,16 @@ body {
  }
  nav > ul {
     display: flex;
+ }
+ nav a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #39282D;
+ }
+ nav a:hover {
+    background-color: #E5E5E5;
+ }
+ nav {
+    background-color: #F8D7DA;
  }
