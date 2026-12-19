@@ -13,10 +13,11 @@ body {
  }
  
  .intro {
+    color: #ffffff;
     max-width: 40em;
     margin: 2em auto;
     padding: 2em;
-    background-color: #ffffff;
+    background-color: #B91C36;
     border-radius: 1em;
     text-align: center;
     font-size: 1.2em;
