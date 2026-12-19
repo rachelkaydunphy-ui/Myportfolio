@@ -11,6 +11,11 @@ body {
     color: #B91C36;
     margin-bottom: 0.5em;
  }
+ 
+ .intro {
+    text-align: center;
+    font-size: 1.2em;
+ }
 
  nav ul {
     list-style-type: none;
