@@ -44,6 +44,5 @@ body {
  nav li:hover > ul {
     display: block;
     position: absolute;
-    min-width: 12em;
     background-color: #F8D7DA;
  }
