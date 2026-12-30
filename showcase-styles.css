@@ -20,7 +20,7 @@
 .graphic {
     flex: 1;
     min-width: 0;
-    max-width: 450px;
+    max-width: 600px;
 }
 
 .graphic img {
