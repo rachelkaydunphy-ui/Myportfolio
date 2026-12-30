@@ -1,0 +1,26 @@
+.artwork {
+    display: flex;
+    align-items: center;
+    margin: 30px auto;
+    max-width: 95%;
+    height: auto;
+}
+
+.description {
+    flex: 1;
+    background-color: #F5dede;
+    padding: 25px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+.graphic {
+    flex: 1;
+    min-width: 0;
+}
+
+.graphic img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
